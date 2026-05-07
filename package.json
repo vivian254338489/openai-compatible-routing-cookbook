@@ -1,0 +1,22 @@
+{
+  "name": "openai-compatible-routing-cookbook",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Provider-neutral examples for OpenAI-compatible task routing, fallback, custom base URLs, SDK migration, and security checks.",
+  "type": "module",
+  "scripts": {
+    "check": "node scripts/check.js"
+  },
+  "dependencies": {
+    "openai": "^6.36.0"
+  },
+  "keywords": [
+    "openai-compatible",
+    "llm-routing",
+    "model-routing",
+    "fallback",
+    "sdk-migration"
+  ],
+  "license": "MIT",
+  "devDependencies": {}
+}
