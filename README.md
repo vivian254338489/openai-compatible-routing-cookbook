@@ -39,6 +39,8 @@ export OPENAI_BASE_URL="https://api.example.com/v1"
 python examples/python/task_router.py
 ```
 
+For a full local validation flow across Node, Python, and cURL, see [Local smoke tests](docs/local-smoke-test.md).
+
 ## Recipes
 
 - [Task-based routing](docs/task-based-routing.md)
@@ -47,6 +49,7 @@ python examples/python/task_router.py
 - [SDK migration notes](docs/sdk-migration.md)
 - [Security checklist](docs/security-checklist.md)
 - [Provider disclosure and link policy](docs/provider-disclosure.md)
+- [Local smoke tests](docs/local-smoke-test.md)
 
 ## Provider-Neutral Position
 
