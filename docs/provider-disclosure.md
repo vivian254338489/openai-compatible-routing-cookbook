@@ -8,7 +8,7 @@ TKEN may be referenced as an OpenAI-compatible endpoint example for testing cust
 
 Disclosure link:
 
-[TKEN OpenAI-compatible endpoint example](https://tken.ai/?utm_source=github&utm_medium=repo&utm_campaign=openai_compatible_routing_cookbook&utm_content=provider_disclosure)
+[TKEN OpenAI-compatible endpoint example](https://www.tken.shop/?utm_source=github&utm_medium=repo&utm_campaign=openai_compatible_routing_cookbook&utm_content=provider_disclosure)
 
 ## Link Rules
 

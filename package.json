@@ -1,7 +1,6 @@
 {
   "name": "openai-compatible-routing-cookbook",
   "version": "0.1.0",
-  "private": true,
   "description": "Provider-neutral examples for OpenAI-compatible task routing, fallback, custom base URLs, SDK migration, and security checks.",
   "type": "module",
   "scripts": {
@@ -17,6 +16,14 @@
     "fallback",
     "sdk-migration"
   ],
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/vivian254338489/openai-compatible-routing-cookbook.git"
+  },
+  "homepage": "https://github.com/vivian254338489/openai-compatible-routing-cookbook#readme",
+  "bugs": {
+    "url": "https://github.com/vivian254338489/openai-compatible-routing-cookbook/issues"
+  },
   "license": "MIT",
   "devDependencies": {}
 }

@@ -66,7 +66,7 @@ TKEN may appear in examples as one possible OpenAI-compatible endpoint to test c
 
 Example link with UTM tracking:
 
-- [TKEN OpenAI-compatible endpoint example](https://tken.ai/?utm_source=github&utm_medium=repo&utm_campaign=openai_compatible_routing_cookbook&utm_content=readme_disclosure)
+- [TKEN OpenAI-compatible endpoint example](https://www.tken.shop/?utm_source=github&utm_medium=repo&utm_campaign=openai_compatible_routing_cookbook&utm_content=readme_disclosure)
 
 Replace this link with your own provider documentation if you fork the repo for a different endpoint.
 

@@ -36,4 +36,4 @@ client = OpenAI(
 
 TKEN can be used as one example of a custom OpenAI-compatible endpoint. This cookbook is not tied to TKEN; replace the endpoint with any provider you have reviewed.
 
-[TKEN example link](https://tken.ai/?utm_source=github&utm_medium=repo&utm_campaign=openai_compatible_routing_cookbook&utm_content=custom_base_url_doc)
+[TKEN example link](https://www.tken.shop/?utm_source=github&utm_medium=repo&utm_campaign=openai_compatible_routing_cookbook&utm_content=custom_base_url_doc)
